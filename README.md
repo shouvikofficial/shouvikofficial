@@ -1,40 +1,47 @@
 ![logo](https://github.com/shouvikofficial/shouvikofficial/blob/main/githubbanner.png)
 
-<h1 align="center">Hi 👋, I'm Shouvik Dhali</h1>
-<h3 align="center">Student of Computer Science and Engineering</h3>
+# Hi 👋, I'm Shouvik Dhali
+### Student of Computer Science and Engineering | FullStack Developer | AI Enthusiast
 
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/67017303/209289640-cde876f9-7b57-4184-b377-72928a8319ae.gif">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shouvikofficial&label=Profile%20views&color=0e75b6&style=flat" alt="shouvikofficial" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=shouvikofficial&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views of Shouvik Dhali" /> </p>
 
-- 🌱 I’m currently learning **Python , Frameworks etc.**
+## About Me
+I am **Shouvik Dhali**, a passionate **CSE student**, **FullStack Developer**, and **AI enthusiast**. I love building projects, learning new technologies, and sharing my knowledge with the community.
 
-- 👨‍💻 All of my projects are available at [www.linkedin.com/in/shouvikofficial](www.linkedin.com/in/shouvikofficial)
+- 🌱 I’m currently learning **Python, Frameworks, and AI technologies**
+- 👨‍💻 All of my projects are available at [LinkedIn](https://www.linkedin.com/in/shouvikofficial)
+- 💬 Ask me about **C, Java, Python**
+- 📫 How to reach me: **shouvikdhali0@gmail.com**
+- ⚡ Fun fact: **I am funny 😎**
 
-- 💬 Ask me about **C , Java, Python**
-
-- 📫 How to reach me **shouvikdhali0@gmail.com**
-
-- ⚡ Fun fact **I am funny😎**
-
-<h3 align="left">Connect with me:</h3>
+## Connect with me
 <p align="left">
-<a href="https://twitter.com/AmiShouvik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="amishouvik" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/shouvik-dhali-b23930291/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shouvikofficial" height="30" width="40" /></a>
-<a href="https://fb.com/amishouvik420" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="amishouvik420" height="30" width="40" /></a>
-<a href="https://instagram.com/mehshouvik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mehshouvik" height="30" width="40" /></a>
-<a href="https://medium.com/@shouvikofficial" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@shouvikofficial" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/shouvikofficial" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="shouvikofficial" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/shouvikofficial" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="shouvikofficial" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shouvikofficial" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shouvikofficial" height="30" width="40" /></a>
-<a href="https://discord.gg/shouvik420" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="shouvik420" height="30" width="40" /></a>
+<a href="https://twitter.com/mehshouvik420" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter Shouvik Dhali" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/mehshouvik420/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn Shouvik Dhali" height="30" width="40" /></a>
+<a href="https://fb.com/amishouvik420" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook Shouvik Dhali" height="30" width="40" /></a>
+<a href="https://instagram.com/mehshouvik420" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram Shouvik Dhali" height="30" width="40" /></a>
+<a href="https://medium.com/@shouvikofficial" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="Medium Shouvik Dhali" height="30" width="40" /></a>
+<a href="https://www.hackerrank.com/shouvikofficial" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank Shouvik Dhali" height="30" width="40" /></a>
+<a href="https://codeforces.com/profile/shouvikofficial" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces Shouvik Dhali" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/shouvikofficial" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode Shouvik Dhali" height="30" width="40" /></a>
+<a href="https://discord.gg/shouvik420" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord Shouvik Dhali" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> </p>
+## Languages and Tools
+<p align="left"> 
+<a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C Programming" width="40" height="40"/> </a> 
+<a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/> </a> 
+<a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/> </a> 
+<a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/> </a> 
+<a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/> </a> 
+<a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/> </a> 
+<a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/> </a> 
+<a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="Photoshop" width="40" height="40"/> </a> 
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shouvikofficial&show_icons=true&locale=en&layout=compact" alt="shouvikofficial" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shouvikofficial&show_icons=true&locale=en" alt="shouvikofficial" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shouvikofficial&" alt="shouvikofficial" /></p>
+## GitHub Stats
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shouvikofficial&show_icons=true&locale=en&layout=compact" alt="Top Languages" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shouvikofficial&show_icons=true&locale=en" alt="GitHub Stats" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shouvikofficial&" alt="GitHub Streak" /></p>
