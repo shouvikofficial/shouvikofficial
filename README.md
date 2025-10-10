@@ -1,4 +1,4 @@
-![logo](https://github.com/shouvikofficial/shouvikofficial/blob/main/githubbanner.png)
+![logo](https://github.com/shouvikofficial/shouvikofficial/blob/main/coverpagemain.png)
 
 # Hi 👋, I'm Shouvik Dhali
 ### a Computer Science and Engineer | FullStack Developer | AI Enthusiast
