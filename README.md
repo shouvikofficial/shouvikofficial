@@ -1,7 +1,7 @@
 ![logo](https://github.com/shouvikofficial/shouvikofficial/blob/main/coverpagemain.png)
 
 # Hi 👋, I'm Shouvik Dhali
-### a Computer Science and Engineer | FullStack Developer | AI Enthusiast
+### Computer Science and Engineer | FullStack Developer | AI Enthusiast
 
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/67017303/209289640-cde876f9-7b57-4184-b377-72928a8319ae.gif">
 
