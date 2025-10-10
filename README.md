@@ -1,19 +1,19 @@
 ![logo](https://github.com/shouvikofficial/shouvikofficial/blob/main/githubbanner.png)
 
 # Hi 👋, I'm Shouvik Dhali
-### Student of Computer Science and Engineering | FullStack Developer | AI Enthusiast
+### a Computer Science and Engineer | FullStack Developer | AI Enthusiast
 
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/67017303/209289640-cde876f9-7b57-4184-b377-72928a8319ae.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shouvikofficial&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views of Shouvik Dhali" /> </p>
 
 ## About Me
-I am **Shouvik Dhali**, a passionate **CSE student**, **FullStack Developer**, and **AI enthusiast**. I love building projects, learning new technologies, and sharing my knowledge with the community.
+I am **Shouvik Dhali**, a passionate **Conputer Science and Enginner**, **FullStack Developer**, and **AI enthusiast**. I love building projects, learning new technologies, and sharing my knowledge with the community.
 
 - 🌱 I’m currently learning **Python, Frameworks, and AI technologies**
 - 👨‍💻 All of my projects are available at [LinkedIn](https://www.linkedin.com/in/shouvikofficial)
-- 💬 Ask me about **C, Java, Python**
-- 📫 How to reach me: **shouvikdhali0@gmail.com**
+- 💬 Ask me about **C, Java, Python, Data Structure**
+- 📫 How to reach me: **shouvikdhali@gmail.com**
 - ⚡ Fun fact: **I am funny 😎**
 
 ## Connect with me
