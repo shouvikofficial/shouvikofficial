@@ -11,10 +11,12 @@
 I am **Shouvik Dhali**, a passionate **Conputer Science and Enginner**, **FullStack Developer**, and **AI enthusiast**. I love building projects, learning new technologies, and sharing my knowledge with the community.
 
 - 🌱 I’m currently learning **Python, Frameworks, and AI technologies**
-- 👨‍💻 All of my projects are available at [LinkedIn](https://www.linkedin.com/in/shouvikofficial)
-- 💬 Ask me about **C, Java, Python, Data Structure**
-- 📫 How to reach me: **shouvikdhali@gmail.com**
-- ⚡ Fun fact: **I am funny 😎**
+- 🌐 Portfolio: **[www.shouvikdhali.me](https://www.shouvikdhali.me/)**
+- 👨‍💻 Projects: **[GitHub](https://github.com/shouvikofficial)**
+- 💼 LinkedIn: **[linkedin.com/in/shouvikofficial](https://www.linkedin.com/in/shouvikofficial)**
+- 💬 Ask me about **C, Java, Python, Data Structures, Machine Learning**
+- 📫 Reach me at: **shouvikdhali@gmail.com**
+- ⚡ Fun fact: **I enjoy turning ideas into real-world applications 🚀**
 
 ## Connect with me
 <p align="left">
