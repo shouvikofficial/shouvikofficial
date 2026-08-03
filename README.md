@@ -1,84 +1,146 @@
+```markdown
 <p align="center">
-  <img src="https://github.com/shouvikofficial/shouvikofficial/blob/main/coverpagemain.png" width="100%" alt="Banner"/>
+  <img src="https://github.com/shouvikofficial/shouvikofficial/blob/main/coverpagemain.png" width="100%">
 </p>
 
-<h1 align="center">Hi 👋, I'm Shouvik Dhali</h1>
+<h1 align="center">
+Hi 👋 I'm <span style="color:#58A6FF;">Shouvik Dhali</span>
+</h1>
 
 <h3 align="center">
-Computer Science Student • Full Stack Developer • AI & Machine Learning Enthusiast
+💻 Full Stack Developer • 🤖 AI Enthusiast • 🎓 Computer Science Student
 </h3>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=shouvikofficial&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/shouvikofficial?logo=github&style=for-the-badge"/>
-<img src="https://img.shields.io/github/stars/shouvikofficial?affiliations=OWNER&style=for-the-badge"/>
+<a href="https://github.com/shouvikofficial">
+<img src="https://img.shields.io/github/followers/shouvikofficial?logo=github&style=for-the-badge">
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=shouvikofficial&style=for-the-badge&color=blue">
+
+<img src="https://img.shields.io/badge/Open%20Source-Lover-success?style=for-the-badge">
 </p>
 
 ---
 
-# 💫 About Me
+<img align="right" width="340" src="https://user-images.githubusercontent.com/67017303/209289640-cde876f9-7b57-4184-b377-72928a8319ae.gif"/>
 
-I'm **Shouvik Dhali**, a Computer Science student passionate about building software, developing AI solutions, and solving real-world problems through technology.
+## 🚀 About Me
 
-I enjoy working with **Machine Learning, Deep Learning, Full Stack Development, and Open Source**.
+🎓 Computer Science & Engineering Student
 
-- 🎓 Computer Science & Engineering Student
-- 🌱 Currently learning **Deep Learning, Python Frameworks, AI**
-- 💻 Interested in **Software Engineering & Artificial Intelligence**
-- 📚 Research interests:
-  - Computer Vision
-  - Deep Learning
-  - Explainable AI (XAI)
-  - Medical AI
-  - Agricultural AI
-- 💬 Ask me about
-  - Python
-  - Java
-  - C
-  - Data Structures & Algorithms
-  - Machine Learning
-- 📧 Email:
-  **shouvikdhali@gmail.com**
+💡 Passionate about AI, Machine Learning and Software Development
+
+🌱 Currently learning
+
+- Python
+- Deep Learning
+- Full Stack Development
+- Computer Vision
+
+💬 Ask me about
+
+- Python
+- Java
+- C
+- Data Structures
+- Machine Learning
+
+📫 **Email**
+
+**shouvikdhali@gmail.com**
+
+⚡ Fun Fact
+
+> I enjoy building projects more than watching tutorials.
+
+<br>
+
+# 🛠 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python"/>
+
+<img src="https://skillicons.dev/icons?i=java"/>
+
+<img src="https://skillicons.dev/icons?i=c"/>
+
+<img src="https://skillicons.dev/icons?i=cpp"/>
+
+<img src="https://skillicons.dev/icons?i=html"/>
+
+<img src="https://skillicons.dev/icons?i=css"/>
+
+<img src="https://skillicons.dev/icons?i=javascript"/>
+
+<img src="https://skillicons.dev/icons?i=nodejs"/>
+
+<img src="https://skillicons.dev/icons?i=mysql"/>
+
+<img src="https://skillicons.dev/icons?i=git"/>
+
+<img src="https://skillicons.dev/icons?i=github"/>
+
+<img src="https://skillicons.dev/icons?i=tensorflow"/>
+
+<img src="https://skillicons.dev/icons?i=pytorch"/>
+
+<img src="https://skillicons.dev/icons?i=opencv"/>
+
+<img src="https://skillicons.dev/icons?i=vscode"/>
+
+<img src="https://skillicons.dev/icons?i=figma"/>
+
+</p>
 
 ---
 
-# 🚀 Tech Stack
+# 📈 GitHub Statistics
 
-### Programming Languages
+<p align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=shouvikofficial&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shouvikofficial&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
-### Frontend
+<p align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=shouvikofficial&theme=tokyonight&hide_border=true"/>
+
 </p>
 
-### Backend
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+# 🏆 GitHub Trophy
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shouvikofficial&theme=algolia&margin-w=15&no-frame=true"/>
+
 </p>
 
-### Database
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,firebase"/>
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shouvikofficial&theme=tokyo-night"/>
+
 </p>
 
-### AI / ML
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv"/>
-</p>
+# 🚀 Featured Projects
 
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,idea"/>
-</p>
+| Project | Description |
+|---------|-------------|
+| 🌿 Sugarcane Disease Classification | Hybrid EfficientNet + Vision Transformer |
+| ❤️ HeartCare | Heart Disease Prediction using Machine Learning |
+| 🥭 Mango Management System | JavaFX Desktop Application |
 
 ---
 
@@ -98,77 +160,17 @@ I enjoy working with **Machine Learning, Deep Learning, Full Stack Development, 
 <img src="https://skillicons.dev/icons?i=instagram"/>
 </a>
 
-<a href="https://fb.com/amishouvik420">
-<img src="https://img.icons8.com/color/48/facebook.png" width="48"/>
-</a>
-
-<a href="https://medium.com/@shouvikofficial">
-<img src="https://img.icons8.com/ios-filled/50/000000/medium-monogram.png" width="48"/>
+<a href="https://github.com/shouvikofficial">
+<img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
 </p>
 
 ---
 
-# 📊 GitHub Analytics
+<h3 align="center">
 
-<p align="center">
+⭐ Thanks for visiting my profile ⭐
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=shouvikofficial&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shouvikofficial&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shouvikofficial&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shouvikofficial&theme=algolia&no-frame=true&margin-w=10"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shouvikofficial&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-### 🌿 Sugarcane Disease Classification
-Deep Learning + Vision Transformer + EfficientNet + Explainable AI
-
-### ❤️ HeartCare
-Heart Failure Prediction System using Machine Learning
-
-### 🥭 Mango Management System
-JavaFX Desktop Application
-
----
-
-# 💡 Quote
-
-> "Code. Learn. Build. Share. Repeat."
-
----
-
-<p align="center">
-
-⭐ Thanks for visiting my profile!
-
-</p>
+</h3>
+```
