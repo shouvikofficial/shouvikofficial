@@ -11,7 +11,6 @@
 I am **Shouvik Dhali**, a **Computer Science Engineer** and recent Computer Science and Engineering graduate of **Daffodil International University**, now working in **research and development** in artificial intelligence, machine learning, and full-stack development. I love building projects, learning new technologies, and sharing my knowledge with the community.
 
 - 🔬 I’m currently working on **research and development in AI, machine learning, and federated learning**
-- 📄 Published paper: **MSPA-Net: A Lightweight Multi-Scale Pyramid Attention Network for Binary Pneumonia Classification on Chest X-Ray Images** — 12th IEEE WIECON-ECE 2026
 - 🌐 Portfolio: **[shouvikdhali.vercel.app](https://shouvikdhali.vercel.app/)**
 - 👨‍💻 Projects: **[GitHub](https://github.com/shouvikofficial)**
 - 💼 LinkedIn: **[linkedin.com/in/mehshouvik420](https://www.linkedin.com/in/mehshouvik420)**
