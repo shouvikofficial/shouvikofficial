@@ -1,20 +1,21 @@
 ![logo](https://github.com/shouvikofficial/shouvikofficial/blob/main/coverpagemain.png)
 
 # Hi 👋, I'm Shouvik Dhali
-### Computer Science and Engineer | FullStack Developer | AI Enthusiast
+### Computer Science Engineer | Research & Development | AI & Machine Learning | Full-Stack Development
 
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/67017303/209289640-cde876f9-7b57-4184-b377-72928a8319ae.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shouvikofficial&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views of Shouvik Dhali" /> </p>
 
 ## About Me
-I am **Shouvik Dhali**, a passionate **Conputer Science and Enginner**, **FullStack Developer**, and **AI enthusiast**. I love building projects, learning new technologies, and sharing my knowledge with the community.
+I am **Shouvik Dhali**, a **Computer Science Engineer** and recent Computer Science and Engineering graduate of **Daffodil International University**, now working in **research and development** in artificial intelligence, machine learning, and full-stack development. I love building projects, learning new technologies, and sharing my knowledge with the community.
 
-- 🌱 I’m currently learning **Python, Frameworks, and AI technologies**
-- 🌐 Portfolio: **[www.shouvikdhali.me](https://www.shouvikdhali.me/)**
+- 🔬 I’m currently working on **research and development in AI, machine learning, and federated learning**
+- 📄 Published paper: **MSPA-Net: A Lightweight Multi-Scale Pyramid Attention Network for Binary Pneumonia Classification on Chest X-Ray Images** — 12th IEEE WIECON-ECE 2026
+- 🌐 Portfolio: **[shouvikdhali.vercel.app](https://shouvikdhali.vercel.app/)**
 - 👨‍💻 Projects: **[GitHub](https://github.com/shouvikofficial)**
-- 💼 LinkedIn: **[linkedin.com/in/shouvikofficial](https://www.linkedin.com/in/shouvikofficial)**
-- 💬 Ask me about **C, Java, Python, Data Structures, Machine Learning**
+- 💼 LinkedIn: **[linkedin.com/in/mehshouvik420](https://www.linkedin.com/in/mehshouvik420)**
+- 💬 Ask me about **Artificial Intelligence, Machine Learning, Federated Learning, Blockchain, Python, Flutter, React, Next.js, Flask**
 - 📫 Reach me at: **shouvikdhali@gmail.com**
 - ⚡ Fun fact: **I enjoy turning ideas into real-world applications 🚀**
 
